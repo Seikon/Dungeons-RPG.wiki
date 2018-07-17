@@ -1,6 +1,6 @@
-## Bienvenido a la Wiki de the Dungeons-RPG!
+# Bienvenido a la Wiki de the Dungeons-RPG!
 
-### 1. Estructura
+## 1. Estructura
 
 El juego estará formado por distintas clases que representarán cada funcionalidad en base al estandar de programación orientada a objetos (POO)
 
@@ -10,4 +10,20 @@ El juego estará formado por distintas clases que representarán cada funcionali
 
 **Monster** Representa a los enemigos controlados por el sistema a los que se deberá enfrentar el jugador durante el transcurso del juego
 
-### 2. Combate
+## 2. Combate
+
+### 2.1 Ataque Básico
+
+Para una ataque básico cuerpo a cuerpo se diferencian dos elementos fundamentales: **atacante** y **objetivo**
+
+El primero será quien realice la acción de atacar y por lo tanto de infringir daño y el objetivo será quien reciba dicho daño.
+
+Para que se realice un ataque con exito, el atacante deberá realizar un "hit" y además que el objetivo no sea capaz de esquivar el golpe.
+
+#### 2.1.1 Hit
+
+Para realizar el hit se lanzará un dado de **1 a n** valores posibles, siendo **n = 100**. si el valor obtenido es menor o igual al atributo precisión del arma (en caso de no poseer, se comparará con el valor por defecto), el hit se completará con **exito**, en caso contrario **fallará** y el objetivo ni siquiera tendrá que realizar ninguna acción evasiva. 
+
+#### 2.1.2 Acción evasiva
+
+En caso de éxito en el hit, el objetivo tiene la oportunidad de repeler el golpe y realizar una acción evasiva sobre el atacante. Para esto, se lanzará un dado y si el valor resultante es menor o igual al atributo evasión del objetivo, el objetivo habrá conseguido esquivar el golpe sin recibir daño; en caso contrario el objetivo recibirá el golpe y habrá que hacer un cálculo de daños sobre el objetivo.
