@@ -27,3 +27,12 @@ Para realizar el hit se lanzará un dado de **1 a n** valores posibles, siendo *
 #### 2.1.2 Acción evasiva
 
 En caso de éxito en el hit, el objetivo tiene la oportunidad de repeler el golpe y realizar una acción evasiva sobre el atacante. Para esto, se lanzará un dado y si el valor resultante es menor o igual al atributo evasión del objetivo, el objetivo habrá conseguido esquivar el golpe sin recibir daño; en caso contrario el objetivo recibirá el golpe y habrá que hacer un cálculo de daños sobre el objetivo.
+
+#### 2.1.2 Cálculo de Daños
+
+Una vez realizado el Hit, y el objetivo no ha esquivado el ataque, el cálculo de daños se realizará de la siguiente forma
+
+**totalDamage = attacker.attack - (attacker.attack * (target.defense / 100));**
+
+finalmente la vida total del objetivo se restara con el daño obtenido.
+
