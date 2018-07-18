@@ -6,7 +6,7 @@ El juego estará formado por distintas clases que representarán cada funcionali
 
 **Character** Representa la clase de la que heredan todos los personajes jugables y monstruos (enemigos). Contiene los atributos básicos para la realización de combates: **ataque**, **defensa**, **velocidad**, **evasión**, **puntos de vida**
 
-**Hero** Representa a los personajes jugables. Además de los atributosde la clase Character (herencia) contendrá la cantidad de puntos de magia y el arma equipada**
+**Hero** Representa a los personajes jugables. Además de los atributosde la clase Character (herencia) contendrá la cantidad de **puntos de magia** y el **arma equipada**
 
 **Monster** Representa a los enemigos controlados por el sistema a los que se deberá enfrentar el jugador durante el transcurso del juego
 
