@@ -52,3 +52,5 @@ Una vez realizado el Hit, y el objetivo no ha esquivado el ataque, el cálculo d
 
 finalmente la vida total del objetivo se restara con el daño obtenido.
 
+### 2.2 Objetos
+
