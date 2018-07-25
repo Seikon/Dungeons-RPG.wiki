@@ -10,9 +10,25 @@ El juego estará formado por distintas clases que representarán cada funcionali
 
 **Monster** Representa a los enemigos controlados por el sistema a los que se deberá enfrentar el jugador durante el transcurso del juego
 
+**BattleController** Representa la clase que controla los turnos y las acciones dentro de la batalla
+
+**Battle** Clase utilizada para hacer los cálculos numéricos dentro del combate
+
 ## 2. Combate
 
-### 2.1 Ataque Básico
+### 2.1 Funcionamiento
+
+La clase **BattleController** será la encargada de gestionar todo lo que tiene que ver con los combates.
+
+Dicha clase controla los estados de cada personaje para ordenar el sistema dinámico de turnos.
+
+Para ello dispone de dos elementos: la **BattleRequest** y la **BattleAction** de cada Personaje.
+
+Cuando un personaje se dispone a realizar una acción, debe generar una **BattleAction** asociada.
+
+Si dicha acción requiere de selección de elementos dentro del combate, como por ejemplo selección de enemigo como objetivo de un ataque, se deberá generar una **BattleRequest** asociada que será generada con lo que el personaje le solicite.
+
+### 2.2 Ataque Básico
 
 Para una ataque básico cuerpo a cuerpo se diferencian dos elementos fundamentales: **atacante** y **objetivo**
 
@@ -20,15 +36,15 @@ El primero será quien realice la acción de atacar y por lo tanto de infringir 
 
 Para que se realice un ataque con exito, el atacante deberá realizar un "hit" y además que el objetivo no sea capaz de esquivar el golpe.
 
-#### 2.1.1 Hit
+#### 2.2.1 Hit
 
 Para realizar el hit se lanzará un dado de **1 a n** valores posibles, siendo **n = 100**. si el valor obtenido es menor o igual al atributo precisión del arma (en caso de no poseer, se comparará con el valor por defecto), el hit se completará con **exito**, en caso contrario **fallará** y el objetivo ni siquiera tendrá que realizar ninguna acción evasiva. 
 
-#### 2.1.2 Acción evasiva
+#### 2.2.2 Acción evasiva
 
 En caso de éxito en el hit, el objetivo tiene la oportunidad de repeler el golpe y realizar una acción evasiva sobre el atacante. Para esto, se lanzará un dado y si el valor resultante es menor o igual al atributo evasión del objetivo, el objetivo habrá conseguido esquivar el golpe sin recibir daño; en caso contrario el objetivo recibirá el golpe y habrá que hacer un cálculo de daños sobre el objetivo.
 
-#### 2.1.2 Cálculo de Daños
+#### 2.2.2 Cálculo de Daños
 
 Una vez realizado el Hit, y el objetivo no ha esquivado el ataque, el cálculo de daños se realizará de la siguiente forma
 
