@@ -36,4 +36,7 @@ Una vez realizado el Hit, y el objetivo no ha esquivado el ataque, el cálculo d
 
 finalmente la vida total del objetivo se restara con el daño obtenido.
 
+#### 2.2.3 Ataque crítico
+Existe la posibilidad de realizar un golpe más fuerte de lo normal. Cuando un personaje realiza un ataque, hay una probabilidad por defecto (o si tiene arma de su arma) de que la fuerza del atacante se multiplique por un **modificador**. Dicho modificador se obtendrá del **arma** y en su defecto saldrá de una **modificador **por defecto. 
+
 ### 2.2 Objetos
