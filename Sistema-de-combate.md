@@ -37,9 +37,18 @@ Una vez realizado el Hit, y el objetivo no ha esquivado el ataque, el cálculo d
 finalmente la vida total del objetivo se restara con el daño obtenido.
 
 #### 2.2.3 Ataque crítico
-Existe la posibilidad de realizar un golpe más fuerte de lo normal. Cuando un personaje realiza un ataque, hay una probabilidad por defecto (o si tiene arma de su arma) de que la fuerza del atacante se multiplique por un **modificador**. Dicho modificador se obtendrá del **arma** y en su defecto saldrá de una **modificador **por defecto. 
+Existe la posibilidad de realizar un golpe más fuerte de lo normal. Cuando un personaje realiza un ataque, hay una probabilidad por defecto (o si tiene arma de su arma) de que la fuerza del atacante se multiplique por un **modificador**. Dicho modificador se obtendrá del **arma** y en su defecto saldrá de una **modificador **por defecto.
 
-### 2.2 Objetos
+### 2.3 Ataque Mágico.
+
+#### 2.3.1 Funcionamiento de la mágia
+La magia se divide en distintos tipos, los cuales producen un tipo de daño distinto.
+
+Por el momento los tipos de magia que existen son los siguientes: **Agua**, **Fuego**, **Electricidad**, **Tierra**, **Viento**, **Oscuridad **y **Luz**.
+
+Cada personaje tendrá un tipo de defensa asociado a cada tipo y con esto se calculará el balance de daños asociado a un tipo de magia distinta.
+
+### 2.4 Objetos
 Durante el combate se pueden utilizar distintos objetos para: recuperar puntos de vida / magia, curar estados alterados, modificar temporalmente los parámetros de los aliados o los enemigos...
 
 Para utilizar objetos, cada personaje generará una **BattleRequest** para seleccionar de una bolsa compartida el objeto que se desea utilizar. Una vez especificado, el personaje deberá seleccionar un aliado o un enemigo que recibirá el efecto del objeto una vez el personaje que lo utiliza le llegue su turno.
